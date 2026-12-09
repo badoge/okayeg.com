@@ -3,6 +3,6 @@ description: Open an issue related to Egdle
 title: "Egdle issue"
 labels: [Egdle]
 body:
-- type: textarea
-  attributes:
-    label: "Write a description"
+  - type: textarea
+    attributes:
+      label: "Write a description"

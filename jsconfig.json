@@ -1,12 +1,9 @@
 {
-  "extends": "$app/tsconfig",
-  "compilerOptions": {
-    "checkJs": false,
-    "sourceMap": true,
-    "types": [
-      "$app/types",
-      "./worker-configuration.d.ts"
-    ]
-  },
-  "include": ["src", "vite.config.js"]
+	"extends": "$app/tsconfig",
+	"compilerOptions": {
+		"strict": true,
+		"sourceMap": true,
+		"types": ["$app/types", "./worker-configuration.d.ts"]
+	},
+	"include": ["src", "vite.config.ts", "prettier.config.js", "eslint.config.js"]
 }
