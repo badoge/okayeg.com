@@ -2,7 +2,11 @@
   "extends": "$app/tsconfig",
   "compilerOptions": {
     "checkJs": false,
-    "sourceMap": true
+    "sourceMap": true,
+    "types": [
+      "$app/types",
+      "./worker-configuration.d.ts"
+    ]
   },
   "include": ["src", "vite.config.js"]
 }
