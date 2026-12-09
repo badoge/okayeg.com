@@ -49,7 +49,7 @@
 		"svgmap": "^2.21.0",
 		"tailwindcss": "^4.3.5",
 		"theme-change": "^3.0.4",
-		"typescript": "^7.0.2",
+		"typescript": "^6.0.3",
 		"unplugin-icons": "^24.0.0",
 		"vite": "^8.4.2",
 		"wrangler": "^4.172.1"
