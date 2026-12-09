@@ -15,11 +15,12 @@
   },
   "devDependencies": {
     "@iconify/json": "^2.2.567",
-    "@sveltejs/adapter-cloudflare": "^8.0.2",
+    "@sveltejs/adapter-cloudflare": "^10.0.0",
     "@sveltejs/kit": "^3.5.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
+    "cf": "^1.0.0",
     "chart.js": "^4.6.3",
     "chartjs-plugin-datalabels": "^2.2.0",
     "chartjs-plugin-zoom": "^3.0.2",
