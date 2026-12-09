@@ -6,33 +6,33 @@
 
 <p>While the base objective may seem straightforward, there are some rules to follow:</p>
 <ul class="italic">
-  <li>
-    No more than two adjacent cells can contain same-colored eggs.
-    <div class="mad-example">
-      <div class="madeg">
-        <img src="/emotes/madeg.webp" alt="Madeg" />
-      </div>
-      <img src="/example/binary-triple.webp" alt="Example: Rule 1" />
-    </div>
-  </li>
-  <li>
-    Each row and column must contain an equal number of different colored eggs.
-    <div class="mad-example">
-      <div class="madeg">
-        <img src="/emotes/madeg.webp" alt="Madeg" />
-      </div>
-      <img src="/example/binary-equal.webp" alt="Example: Rule 2" />
-    </div>
-  </li>
-  <li>
-    There can be no identical rows or columns.
-    <div class="mad-example">
-      <div class="madeg">
-        <img src="/emotes/madeg.webp" alt="Madeg" />
-      </div>
-      <img src="/example/binary-ident.webp" alt="Example: Rule 3" />
-    </div>
-  </li>
+	<li>
+		No more than two adjacent cells can contain same-colored eggs.
+		<div class="mad-example">
+			<div class="madeg">
+				<img src="/emotes/madeg.webp" alt="Madeg" />
+			</div>
+			<img src="/example/binary-triple.webp" alt="Example: Rule 1" />
+		</div>
+	</li>
+	<li>
+		Each row and column must contain an equal number of different colored eggs.
+		<div class="mad-example">
+			<div class="madeg">
+				<img src="/emotes/madeg.webp" alt="Madeg" />
+			</div>
+			<img src="/example/binary-equal.webp" alt="Example: Rule 2" />
+		</div>
+	</li>
+	<li>
+		There can be no identical rows or columns.
+		<div class="mad-example">
+			<div class="madeg">
+				<img src="/emotes/madeg.webp" alt="Madeg" />
+			</div>
+			<img src="/example/binary-ident.webp" alt="Example: Rule 3" />
+		</div>
+	</li>
 </ul>
 
 <div class="divider"></div>
@@ -44,53 +44,53 @@
 <div class="divider"></div>
 
 <p>
-  <strong> There will be a new puzzle every day! Keep playing and share your score with friends! </strong>
+	<strong> There will be a new puzzle every day! Keep playing and share your score with friends! </strong>
 </p>
 
 <p>
-  <small>
-    Game concept is also known as Takuzu or Binary Sudoku.
-    <br />
-    Design is based on
-    <a class="text-primary" href="https://0hh1.com/" rel="noreferrer" target="_blank">0h h1</a>
-    logic game.
-  </small>
+	<small>
+		Game concept is also known as Takuzu or Binary Sudoku.
+		<br />
+		Design is based on
+		<a class="text-primary" href="https://0hh1.com/" rel="noreferrer" target="_blank">0h h1</a>
+		logic game.
+	</small>
 </p>
 
 <style>
-  img.main {
-    margin-left: 5%;
-    width: 90%;
-    height: auto;
-  }
+	img.main {
+		margin-left: 5%;
+		width: 90%;
+		height: auto;
+	}
 
-  .mad-example {
-    width: 88%;
-    height: auto;
-    display: flex;
-    flex-flow: row nowrap;
-    justify-content: center;
-    align-items: center;
-    gap: 1em;
-  }
-  .mad-example > img {
-    flex: 1 0 auto;
-    width: 75%;
-    height: auto;
-  }
-  .madeg {
-    flex: 0 auto;
-    display: flex;
-  }
-  .madeg img {
-    margin: auto;
-    width: 80%;
-    height: auto;
-  }
+	.mad-example {
+		width: 88%;
+		height: auto;
+		display: flex;
+		flex-flow: row nowrap;
+		justify-content: center;
+		align-items: center;
+		gap: 1em;
+	}
+	.mad-example > img {
+		flex: 1 0 auto;
+		width: 75%;
+		height: auto;
+	}
+	.madeg {
+		flex: 0 auto;
+		display: flex;
+	}
+	.madeg img {
+		margin: auto;
+		width: 80%;
+		height: auto;
+	}
 
-  @media all and (max-width: 400px) {
-    .madeg img {
-      height: 20%;
-    }
-  }
+	@media all and (max-width: 400px) {
+		.madeg img {
+			height: 20%;
+		}
+	}
 </style>

@@ -1,5 +1,5 @@
 <script>
-  import currentGame from "#lib/utils/state.js";
+	import currentGame from "#lib/utils/state.js";
 </script>
 
 <p>This is a memory game where you need to match the eggs.</p>
@@ -10,14 +10,14 @@
 <div class="divider"></div>
 
 <p>
-  Any pair of cells will match if they have the same color. There are
-  <b>{$currentGame.colors.length}</b>
-  distinct colors in total.
+	Any pair of cells will match if they have the same color. There are
+	<b>{$currentGame.colors.length}</b>
+	distinct colors in total.
 </p>
 
 <p>
-  If you are having a hard time distinguishing between cells of similar colors, try enabling the
-  <strong>✴️&nbsp;Visual aid mode</strong>.
+	If you are having a hard time distinguishing between cells of similar colors, try enabling the
+	<strong>✴️&nbsp;Visual aid mode</strong>.
 </p>
 
 <div class="divider"></div>
@@ -25,9 +25,9 @@
 <p class="fw-bold">Field will be refreshed each day! Keep playing and share your score with friends!</p>
 
 <style>
-  img {
-    margin-left: 5%;
-    width: 90%;
-    height: auto;
-  }
+	img {
+		margin-left: 5%;
+		width: 90%;
+		height: auto;
+	}
 </style>

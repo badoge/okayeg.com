@@ -6,22 +6,22 @@
 <div class="divider"></div>
 
 <p>
-  <strong>♨️&nbsp;Hard mode</strong> is an optional challenge. Field cells will fade out after some time, requiring you to keep track of your previous actions. Also this mode adds a
-  <em>🍳&nbsp;broken egg</em>: if you find one, game will instantly end as a loss.
+	<strong>♨️&nbsp;Hard mode</strong> is an optional challenge. Field cells will fade out after some time, requiring you to keep track of your previous actions. Also this mode adds a
+	<em>🍳&nbsp;broken egg</em>: if you find one, game will instantly end as a loss.
 </p>
 
 <div class="divider"></div>
 
 <p>
-  <strong>Field will be refreshed each day! Keep playing and share your score with friends!</strong>
+	<strong>Field will be refreshed each day! Keep playing and share your score with friends!</strong>
 </p>
 
 <p><small>Original game idea by <span class="text-primary">Android#5997</span></small></p>
 
 <style>
-  img {
-    margin-left: 5%;
-    width: 90%;
-    height: auto;
-  }
+	img {
+		margin-left: 5%;
+		width: 90%;
+		height: auto;
+	}
 </style>

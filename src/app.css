@@ -1,40 +1,40 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 @plugin "daisyui" {
-  themes:
-    forest --default,
-    lemonade;
+	themes:
+		forest --default,
+		lemonade;
 }
 @import "highlight.js/styles/github-dark-dimmed.min.css";
 
 .hljs {
-  border-radius: 0.5rem;
+	border-radius: 0.5rem;
 }
 
 .emotecontainer {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  text-align: center;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	text-align: center;
 }
 
 .emote {
-  margin: 5px;
-  width: fit-content;
+	margin: 5px;
+	width: fit-content;
 }
 
 .emote > img {
-  margin-inline: auto;
+	margin-inline: auto;
 }
 
 .emotetextwide {
-  max-width: 384px;
-  text-overflow: ellipsis;
-  overflow: hidden;
+	max-width: 384px;
+	text-overflow: ellipsis;
+	overflow: hidden;
 }
 
 .emotetext {
-  max-width: 112px;
-  text-overflow: ellipsis;
-  overflow: hidden;
+	max-width: 112px;
+	text-overflow: ellipsis;
+	overflow: hidden;
 }

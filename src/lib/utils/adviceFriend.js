@@ -4,20 +4,20 @@ import { mount } from "svelte";
 import AdviceFriend from "#lib/elements/AdviceFriend.svelte";
 
 function mountAdviceFriend(content, title, buttonText, actionCallback = nullFunction) {
-  if (!browser) return;
+	if (!browser) return;
 
-  const adviceFriend = mount(AdviceFriend, {
-    props: {
-      title,
-      content,
-      buttonText,
-      interactive: actionCallback && actionCallback !== nullFunction,
-      actionCallback,
-    },
-    target: document.body,
-  });
+	const adviceFriend = mount(AdviceFriend, {
+		props: {
+			title,
+			content,
+			buttonText,
+			interactive: actionCallback && actionCallback !== nullFunction,
+			actionCallback,
+		},
+		target: document.body,
+	});
 
-  return adviceFriend;
+	return adviceFriend;
 }
 
 /**
@@ -26,7 +26,7 @@ function mountAdviceFriend(content, title, buttonText, actionCallback = nullFunc
  * @returns {AdviceFriend}
  */
 export function showAdviceFriend(content, title = "") {
-  return mountAdviceFriend(content, title, null, null);
+	return mountAdviceFriend(content, title, null, null);
 }
 
 /**
@@ -36,5 +36,5 @@ export function showAdviceFriend(content, title = "") {
  * @returns {AdviceFriend}
  */
 export function showConfirmAdviceFriend(content, buttonText = "OK", actionCallback = nullFunction) {
-  return mountAdviceFriend(content, null, buttonText, actionCallback);
+	return mountAdviceFriend(content, null, buttonText, actionCallback);
 }

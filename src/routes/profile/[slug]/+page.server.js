@@ -1,5 +1,5 @@
 export function load({ params }) {
-  return {
-    slug: params.slug,
-  };
+	return {
+		slug: params.slug,
+	};
 }

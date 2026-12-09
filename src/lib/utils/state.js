@@ -9,7 +9,7 @@ currentGame.subscribe((s) => {
 */
 
 export function forceUpdateDOM() {
-  currentGame.update((s) => s);
+	currentGame.update((s) => s);
 }
 
 export default currentGame;
